@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JuicyRemedies-Level2-CapstoneProject</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.11"></script>
+</head>
+    <body class="bg-stone-200 text-stone-800">
+    <header class="sticky top-0 bg-stone-700 text-stone-100 px-4 py-4">
+        <nav class="flex flex-wrap justify-between items-center gap-3">
+            <a href="#" class="text-xl font-bold text-teal-300">Juicy Remedies</a>
+            <ul class="flex gap-6 text-sm font-medium">
+                <li><a href="#landscape-photos" class=""hover:text-teal-300></a>Seasonal</li>
+                <li><a href="#hours" class="hover:text-teal-300">Hours</a></li>
+                <li><a href="#location" class="hover:text-teal-300">Location</a></li>
+                <li><a href="#chat" class="bg-teal-600 px-4 py-1 rounded-md hover:bg-teal-500">Ask Us About Our Services</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <!--Hero Section-->
+        <section class="bg-stone-800 text-stone-100 py-20 px-4">
+            <div class="text-center">
+                <p>African Holistic Remedies</p>
+                <h1 class="text-4xl md:text-5xl">Straight from Dr. Laailah Afrika's <br /><i class="">African Holistic Heath</i> book</h1>
+                <p class="text-stone-300 mb-8">Referenced and researched.</p>
+                <a href="#getBook" class="bg-teal-600 px-6 py-3 rounded-md">Buy your own copy</a>
+                </div>
+            </section>
+
+            <!-- Menu section-->
+             <section id="menu" class="mx-8">
+                <h2 class="text-3xl ">Menu</h2>
+                <p class="text-stone-600 mt-2 mb-8">Seasonal drinks ...</p>
+             
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
+                    <!-- Card 1 -->
+                     <article class="bg-white rounded-xl shadow-md border-stone-300 p-4">
+                        <img src="images/" alt="" class="w-full rounded-lg object-cover">
+                        <p class="text-sm font-bold text-teal-700">Current season:</p>
+                        <h3>Description &amp; </h3>
+                        <p class="text-sm text-stone-600 mt-2">Full Description</p>
+                        <p class="text-lg mt-2">$</p>
+                     </article>
+
+                    <!-- Card 2 -->
+                    <article class="bg-white rounded-xl shadow-md border-stone-300 p-4">
+                        <img src="images/" alt="" class="w-full rounded-lg object-cover">
+                        <p class="text-sm font-bold text-teal-700">Current season:</p>
+                        <h3>Description &amp; </h3>
+                        <p class="text-sm text-stone-600 mt-2">Full Description</p>
+                        <p class="text-lg mt-2">$</p>
+                    </article>
+
+                    <!-- Card 3 -->
+                    <article class="bg-white rounded-xl shadow-md border-stone-300 p-4">
+                        <img src="images/" alt="" class="w-full rounded-lg object-cover">
+                        <p class="text-sm font-bold text-teal-700">Current season:</p>
+                        <h3>Description &amp; </h3>
+                        <p class="text-sm text-stone-600 mt-2">Full Description</p>
+                        <p class="text-lg mt-2">$</p>
+                    </article>
+
+                    <!-- Card 4 -->
+                    <article class="bg-white rounded-xl shadow-md border-stone-300 p-4">
+                        <img src="images/" alt="" class="w-full rounded-lg object-cover">
+                        <p class="text-sm font-bold text-teal-700">Current season:</p>
+                        <h3>Description &amp; </h3>
+                        <p class="text-sm text-stone-600 mt-2">Full Description</p>
+                        <p class="text-lg mt-2">$</p>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Hours and Location-->
+             <section class=""py-16 px-4>
+                <div class="mx-auto grid-cols-1 md:grid-cols-2 gap-10">
+                <!--Hours -->
+                <article id="hours" class="bg-white p-8 rounded-xl shadow-lg">
+                    <h2 class="text-2xl font-bold text-stone-900 ">Truck Hours</h2>
+                    <ul>
+                        <li>Monday, Wednesday, Friday: <strong>4:00 PM to 6:00PM</strong></li>
+                        <li>Tuesday, Thursday: <strong>CLOSED</strong></li>
+                        <li>Saturday, Sunday: <strong>9:00 AM to 6:00 PM</strong></li>
+                    </ul>
+                </article>
+
+                <!--Location -->
+                <article id="location" class="bg-white p-8 rounded-xl shadow-lg">
+                    <h2 class="text-2xl font-bold text-stone-900 ">Truck Location</h2>
+                    <ul>
+                        <p class="font-medium">Monday, Wednesday, Friday:<strong> Uptown Charlotte</strong></p>
+                        <p class="font-medium"><strong>Charlotte</strong></p>
+                        <p class="text-sm"><strong>We Cater in Charlotte. </strong></p>
+                    </ul>
+                </article>
+                </div>
+             </section>
+
+             <section id="chat" class="py-16 px-4">
+                <div class="bg-white rounded-2xl shadow-lg border border-stone-200>
+                    <div class="bg-stone-900 text-stone-200 px-6 py-4 rounded-t-2xl>
+                        <h2 class="text-lg font-bold text-teal-300">Ask our AI helper</h2>
+                        <p class="text-sm text-stone-400">
+                            ASK about our recipes. Learn more about Dr. Laaila Afrika
+                        </p>
+                    </div>
+                    <div class="p-6">
+                        <div id="messages"></div>
+                        <div id="status"></div>
+
+                        <div class="flex gap-3">
+                            <input 
+                                type="text" 
+                                id="question"
+                                placeholder="How much is the book?"
+                                class="flex-1 rounded-lg border border-stone-300 px-4 py-2.5 text-sm"
+                            />
+                        <button id="ask-btn" class="bg-teal-600 text-white rounded-lg hover:bg-teal-500 p-5"></button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            script 
+        </main>
+
+        <footer class="bg-stone-900 text-stone-400 text-center py-6 text-sm">
+            <p>Juicy Remedies - Inspired by African Holistic Health - Level 2 Capstone Project</p>
+        </footer>
+        <script src="script.js"></script>
+    </body>
+</html>
