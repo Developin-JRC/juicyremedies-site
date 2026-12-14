@@ -3,18 +3,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>JuicyRemedies-Level2-CapstoneProject</title>
+    <title>A Truckload of Juicy Remedies</title>
+    <!-- Tailwind CSS loaded from a CDN -->
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.11"></script>
 </head>
-    <body class="bg-stone-200 text-stone-800">
+<body class="bg-stone-200 text-stone-800">
+    <!-- Sticky header with site name and navigation links -->
     <header class="sticky top-0 bg-stone-700 text-stone-100 px-4 py-4">
         <nav class="flex flex-wrap justify-between items-center gap-3">
-            <a href="#" class="text-xl font-bold text-teal-300">Juicy Remedies</a>
+            <a href="#" class="text-xl font-bold text-teal-300">A Truckload of Juicy Remedies</a>
+            
             <ul class="flex gap-6 text-sm font-medium">
-                <li><a href="#landscape-photos" class=""hover:text-teal-300></a>Seasonal</li>
-                <li><a href="#hours" class="hover:text-teal-300">Hours</a></li>
-                <li><a href="#location" class="hover:text-teal-300">Location</a></li>
-                <li><a href="#chat" class="bg-teal-600 px-4 py-1 rounded-md hover:bg-teal-500">Ask Us About Our Services</a></li>
+                <li>
+                    <a href="#landscape-photos" class=""hover:text-teal-300></a>Seasonal</li>
+                <li>
+                    <a href="#hours" class="hover:text-teal-300">Hours</a></li>
+                <li>
+                    <a href="#location" class="hover:text-teal-300">Location</a></li>
+                <li>
+                    <a href="#chat" class="bg-teal-600 px-4 py-1 rounded-md hover:bg-teal-500"
+                    >Ask About Our Services</a
+                ></li>
             </ul>
         </nav>
     </header>
@@ -23,24 +32,49 @@
         <!--Hero Section-->
         <section class="bg-stone-800 text-stone-100 py-20 px-4">
             <div class="text-center">
-                <p>African Holistic Remedies</p>
-                <h1 class="text-4xl md:text-5xl">Straight from Dr. Laailah Afrika's <br /><i class="">African Holistic Health</i> book</h1>
-                <p class="text-stone-300 mb-8">Referenced and researched.</p>
-                <a href="#getBook" class="bg-teal-600 px-6 py-3 rounded-md">Buy your own copy</a>
-                </div>
-            </section>
+                <p class="text-teal-300 uppercase">
+                    African Holistic Remedies
+                </p>
+                <h1 class="text-4xl md:text-5xl">
+                    Straight from Dr. Laailah Afrika's <br />
+                    <i class="">African Holistic Health</i> book</h1>
+                    
+                    <p class="text-orange-300 mb-8">
+                    Herbal teas, Lattes, Mochas, and Juices <br />
+                    </p>
+                    
+                    <p class="text-orange-300 mb-8">
+                    Get your seasonal recipes to-go. 
+                    <br />Schedule a class. 
+                    <br />Hire a barista for your event.
+                    </p>
+                
+                <a 
+                    href="#getBook" 
+                    class="bg-teal-600 px-6 py-3 rounded-md hover:bg-teal-500"
+                    >Recipes</a
+                >
+            </div>
+        </section>
 
-            <!-- Menu section-->
-             <section id="menu" class="mx-8">
-                <h2 class="text-3xl ">Menu</h2>
-                <p class="text-stone-600 mt-2 mb-8">Seasonal drinks ...</p>
-             
-                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
+        <!-- Menu section - w/4 cards -->
+        <section id="menu" class="mx-auto max-w-6xl py-16 px-4">
+            <!--<div class="text-center"> -->
+            <h2 class="text-3xl">Seasonal Drinks</h2>
+            <p class="text-stone-600 mt-2 mb-8">
+                Unique blends of seasonal drinks to soothe, warm, or cool your palette... <br />
+                properly combined to aid digestion because health is in what you absorb.
+            </p>
+            
+        <div 
+            id="product-grid" 
+            class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <article class="bg-white rounded-xl shadow-md border border-stone-300 p-4">
                     <!-- Card 1 -->
                      <article class="bg-white rounded-xl shadow-md border-stone-300 p-4">
                         <img src="images/" alt="" class="w-full rounded-lg object-cover">
-                        <p class="text-sm font-bold text-teal-700">Current season:</p>
-                        <h3>Description &amp; </h3>
+                        <h3 class="text-lg font-bold text-teal-700">Herbal teas:</h3>
+                        <p>Herbal Remedies &amp; </p>
                         <p class="text-sm text-stone-600 mt-2">Full Description</p>
                         <p class="text-lg mt-2">$</p>
                      </article>
@@ -48,8 +82,8 @@
                     <!-- Card 2 -->
                     <article class="bg-white rounded-xl shadow-md border-stone-300 p-4">
                         <img src="images/" alt="" class="w-full rounded-lg object-cover" />
-                        <p class="text-sm font-bold text-teal-700">Current season:</p>
-                        <h3>Description &amp; </h3>
+                        <h3 class="text-lg font-bold text-teal-700">Chai:</h3>
+                        <p>Chai teas &amp; Lattes</p>
                         <p class="text-sm text-stone-600 mt-2">Full Description</p>
                         <p class="text-lg mt-2">$</p>
                     </article>
@@ -57,8 +91,8 @@
                     <!-- Card 3 -->
                     <article class="bg-white rounded-xl shadow-md border-stone-300 p-4">
                         <img src="images/" alt="" class="w-full rounded-lg object-cover">
-                        <p class="text-sm font-bold text-teal-700">Current season:</p>
-                        <h3>Description &amp; </h3>
+                        <h3 class="text-lg font-bold text-teal-700">Mochas:</h3>
+                        <p>Remedial Cacao &amp; Mochas</p>
                         <p class="text-sm text-stone-600 mt-2">Full Description</p>
                         <p class="text-lg mt-2">$</p>
                     </article>
@@ -66,8 +100,8 @@
                     <!-- Card 4 -->
                     <article class="bg-white rounded-xl shadow-md border-stone-300 p-4">
                         <img src="images/" alt="" class="w-full rounded-lg object-cover">
-                        <p class="text-sm font-bold text-teal-700">Current season:</p>
-                        <h3>Description &amp; </h3>
+                        <h3 class="text-lg font-bold text-teal-700">Lattes</h3>
+                        <p>Organic Lattes &amp; </p>
                         <p class="text-sm text-stone-600 mt-2">Full Description</p>
                         <p class="text-lg mt-2">$</p>
                     </article>
@@ -100,8 +134,8 @@
              </section>
 
              <section id="chat" class="py-16 px-4">
-                <div class="bg-white rounded-2xl shadow-lg border border-stone-200>
-                    <div class="bg-stone-900 text-stone-200 px-6 py-4 rounded-t-2xl>
+                <div class="bg-white rounded-2xl shadow-lg border border-stone-200">
+                    <div class="bg-stone-900 text-stone-200 px-6 py-4 rounded-t-2xl">
                         <h2 class="text-lg font-bold text-teal-300">Ask our AI helper</h2>
                         <p class="text-sm text-stone-400">
                             ASK about our recipes. Learn more about Dr. Laaila Afrika
@@ -118,12 +152,20 @@
                                 placeholder="How much is the book?"
                                 class="flex-1 rounded-lg border border-stone-300 px-4 py-2.5 text-sm"
                             />
-                        <button id="ask-btn" class="bg-teal-600 text-white rounded-lg hover:bg-teal-500 p-5"></button>
+                        <button id="ask-btn" class="bg-teal-600 text-white rounded-lg hover:bg-teal-500 p-5">Ask Us</button>
+                        </div>
+
+                        <!-- Challenge H - Quick actions buttons-->
+                        <p class="mt-4 mb-4 font-bold text-stone-600">Try asking:</p>
+                        <div class="flex flex-wrap gap-3">
+                            <button id="hours-quick" class="bg-teal-200 px-4 py-1 rounded-lg hover:bg-teal-500">What are your hours?</button>
+                            <button id="location-quick" class="bg-teal-200 px-4 py-1 rounded-lg hover:bg-teal-500">Where are you located?</button>
+                            <button id="size-quick" class="bg-teal-200 px-4 py-1 rounded-lg hover:bg-teal-500">Can you give me a list of the small paintings?</button>
                         </div>
                     </div>
                 </div>
             </section>
-            script 
+            
         </main>
 
         <footer class="bg-stone-900 text-stone-400 text-center py-6 text-sm">
